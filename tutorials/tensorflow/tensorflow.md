@@ -9,7 +9,7 @@ Please use `Xcode 15.3` and `Apple clang version 15.0.0 (clang-1500.3.9.4)` or l
 1. Create a new Env.
 
     ```shell
-    conda create -n tensorflow-macos python=3.13 # Python 3.10, 3.11 and 3.12 are also supported.
+    conda create -n tensorflow-macos python=3.14 # Python 3.10, 3.11, 3.12 and 3.13 are also supported.
     conda activate tensorflow-macos
     ```
 
@@ -22,19 +22,19 @@ Please use `Xcode 15.3` and `Apple clang version 15.0.0 (clang-1500.3.9.4)` or l
     bazel --version # Make sure the version is 7.7.0.
     ```
 
-3. Download and extract `tensorflow 2.21.0`.
+3. Download and extract `tensorflow 2.22.0`.
 
     ```shell
-    wget https://github.com/tensorflow/tensorflow/archive/refs/tags/v2.21.0.zip
-    unzip v2.21.0.zip
-    cd tensorflow-2.21.0
+    wget https://github.com/tensorflow/tensorflow/archive/refs/tags/v2.22.0.zip
+    unzip v2.22.0.zip
+    cd tensorflow-2.22.0
     ```
 
 4. Set the environment variable `MACOSX_DEPLOYMENT_TARGET` and `TF_PYTHON_VERSION`.
 
     ```shell
     export MACOSX_DEPLOYMENT_TARGET=12.0
-    export TF_PYTHON_VERSION=3.13 # Corresponding to the Python version above, please.
+    export TF_PYTHON_VERSION=3.14 # Corresponding to the Python version above, please.
     ```
 
 5. Configure the build.

@@ -9,7 +9,7 @@
 1. 创建新的环境.
 
     ```shell
-    conda create -n tensorflow-macos python=3.13 # 这里Python版本也可以使用3.10, 3.11和3.12.
+    conda create -n tensorflow-macos python=3.14 # 这里Python版本也可以使用3.10, 3.11, 3.12和3.13.
     conda activate tensorflow-macos
     ```
 
@@ -22,19 +22,19 @@
     bazel --version # 确保版本是7.7.0即可.
     ```
 
-3. 下载并解压`tensorflow 2.21.0`.
+3. 下载并解压`tensorflow 2.22.0`.
 
     ```shell
-    wget https://github.com/tensorflow/tensorflow/archive/refs/tags/v2.21.0.zip
-    unzip v2.21.0.zip
-    cd tensorflow-2.21.0
+    wget https://github.com/tensorflow/tensorflow/archive/refs/tags/v2.22.0.zip
+    unzip v2.22.0.zip
+    cd tensorflow-2.22.0
     ```
 
 4. 设置环境变量`MACOSX_DEPLOYMENT_TARGET`和`TF_PYTHON_VERSION`.
 
     ```shell
     export MACOSX_DEPLOYMENT_TARGET=12.0
-    export TF_PYTHON_VERSION=3.13 # 请和上面的Python版本对应.
+    export TF_PYTHON_VERSION=3.14 # 请和上面的Python版本对应.
     ```
 
 5. 配置build.

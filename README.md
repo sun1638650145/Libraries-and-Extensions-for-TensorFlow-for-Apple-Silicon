@@ -17,3 +17,4 @@ This Repo will provide TensorFlow libraries and extended build tutorials that re
 * Support for `Python 3.12` is provided starting from `tensorflow 2.16.1`.
 * Support for `Python 3.13` is provided starting from `tensorflow 2.20.0`.
 * Starting from `tensorflow 2.21.0`, support for `Python 3.9` has been removed.
+* Support for `Python 3.14` is provided starting from `tensorflow 2.22.0`.
