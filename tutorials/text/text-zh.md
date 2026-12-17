@@ -9,14 +9,14 @@
 1. 创建新的环境并安装Apple提供的依赖项.
 
    ```shell
-   conda create -n tensorflow-macos python=3.13 # 这里Python版本也可以使用Python 3.10, 3.11和3.12.
+   conda create -n tensorflow-macos python=3.14 # 这里Python版本也可以使用Python 3.10, 3.11, 3.12和3.13.
    conda activate tensorflow-macos
    ```
    
 2. 安装`tensorflow`.
 
    ```shell
-   pip install tensorflow==2.21.0
+   pip install tensorflow==2.22.0
    ```
 
 3. 安装`bazel 7.7.0`.
@@ -28,12 +28,12 @@
    bazel --version # 确保版本是7.7.0即可.
    ```
 
-4. 下载并解压`text 2.21.1`.
+4. 下载并解压`text 2.22.0`.
 
    ```shell
-   wget https://github.com/tensorflow/text/archive/refs/tags/v2.21.1.zip
-   unzip ./v2.21.1.zip
-   cd text-2.21.1
+   wget https://github.com/tensorflow/text/archive/refs/tags/v2.22.0.zip
+   unzip ./v2.22.0.zip
+   cd text-2.22.0
    ```
 
 5. 运行脚本构建.
